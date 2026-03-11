@@ -1,0 +1,1 @@
+This is my react-native app for ai-tutoring.
